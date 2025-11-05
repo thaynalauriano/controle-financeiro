@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle Financeiro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Controle Financeiro</h1>
+
+        <div class="form">
+            <input id="descricao" type="text" placeholder="Descrição">
+            <input id="valor" type="number" placeholder="Valor (R$)">
+            <select id="tipo">
+                <option value="entrada">Entrada</option>
+                <option value="saida">Saída</option>
+            </select>
+            <button onclick="adicionar()">Adicionar</button>
+        </div>
+
+        <h2>Registros</h2>
+        <ul id="lista"></ul>
+
+        <div class="resumo">
+            <p><strong>Total de Entradas:</strong> R$ <span id="totalEntradas">0.00</span></p>
+            <p><strong>Total de Saídas:</strong> R$ <span id="totalSaidas">0.00</span></p>
+            <p><strong>Saldo Final:</strong> R$ <span id="saldo">0.00</span></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
